@@ -1,0 +1,6 @@
+{
+  "name": "Centurion Party",
+  "description": "Offline 1 to 100 player party game arena with 10 arcade, survival, and mind games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
